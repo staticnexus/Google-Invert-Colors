@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "Invert Colors",
+  "version": "1.0",
+  "description": "Inverts all colors on every webpage.",
+  "permissions": [],
+  "host_permissions": ["<all_urls>"],
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"]
+    }
+  ]
+}
